@@ -1,4 +1,6 @@
 
+## 1. Constitution  
+
 /speckit-constitution 
 Set principles for Automated Test Framework based on Playwright and Typescript. This will validate an external system (saleor) which is not managed in this project. 
 This project validated Saleor web application and its backed GraphQL service.  
@@ -16,6 +18,8 @@ This project validated Saleor web application and its backed GraphQL service.
 * Documentation describing framework will be saved in /docs document. 
 * the test case ./tests/seed.spec.ts should not be deleted nor modified automatically. The case has the tag "@seed" to identify it. Update package.json with a similar "playwright test --grep-invert @seed " so this is not executed. Do not remove/exclude from playwright.config.ts since it is required by playwright agents (mcp, cli)
 
+
+## 2. Specify  
 
 /speckit-specify
 Define the specs for the test automation framework to validate Saleor platform.
@@ -36,20 +40,17 @@ Define the specs for the test automation framework to validate Saleor platform.
 * Test suites should cover each Saleor Core component, listed in https://docs.saleor.io/developer. Because the intial scope is only Customer Management, consider a test suite for component "User" in general and a separate for "Customer Management". Apply the same principle on others.
 * Ensure test do not require SALEOR_API_TOKEN to be a staff user nor have MANAGE_USERS permission.
 
-/speckit-clarify
-clarify and share findings, as well save in file ./clarify-todo.modified for future review. Still, ask in this chat to resolve it. 
-
+## 3. Plan 
 
 /specikit-plan
 Create a plan for the spec, using playwright with typescript, following the rules from @constitution
 
+## 4. Tasks 
 
 /speckit-tasks 
 Create the tasks for the plan 
 
+## 5. Implement
 
-/speckit-implement implement following @tasks.md 
-
-
-update README.md to describe the project and provide the instructions to run the test. Include a reference to test-framework.md
- to avoid duplicated information
+/speckit-implement 
+implement following @tasks.md 
