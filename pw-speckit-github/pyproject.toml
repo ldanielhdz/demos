@@ -1,0 +1,22 @@
+[project]
+name = "pw-speckit-github"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Daniel Hernandez", email = "ldanielhdz@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+pw-speckit-github = "pw_speckit_github:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "python-dotenv>=1.2.4",
+]

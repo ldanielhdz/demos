@@ -1,0 +1,26 @@
+{
+  "name": "pw-speckit-github",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test --grep-invert @seed",
+    "test:acceptance": "playwright test --grep @acceptance --grep-invert @seed",
+    "test:regression": "playwright test --grep @regression --grep-invert @seed",
+    "test:list": "playwright test --list",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=26.0.0 <27"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.1.2"
+  }
+}
