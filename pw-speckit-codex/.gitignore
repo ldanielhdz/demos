@@ -1,0 +1,27 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+.env*
+!.env.example
+.playwright-mcp/
+.saleor-slots/
+.venv/
+venv/
+*.egg-info/
+__pycache__/
+*.pyc
+dist/
+build/
+coverage/
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,23 @@
+{
+  "name": "pw-speckit-codex",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "typecheck": "tsc -p ts.config.json --noEmit",
+    "test:framework": "playwright test -c framework-checks/playwright.config.ts",
+    "test": "playwright test",
+    "recover": "tsc --ignoreConfig --module NodeNext --target ES2022 --outDir build/recovery --rootDir . --types node --skipLibCheck support/recover-cli.ts && node build/recovery/support/recover-cli.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.1.2"
+  },
+  "private": true
+}
